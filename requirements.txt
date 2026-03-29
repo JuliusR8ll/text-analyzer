@@ -1,0 +1,7 @@
+# requirements.txt
+# ----------------
+# This project uses ONLY Python standard-library modules.
+# No third-party packages are required.
+#
+# To run the tests, install pytest:
+pytest>=7.0
